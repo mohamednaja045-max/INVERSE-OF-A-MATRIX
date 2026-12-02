@@ -24,6 +24,7 @@ b=numpy.linalg.inv(a)
 print(b)
 
 ## Output:<img width="668" height="804" alt="{E60A1890-89E2-4696-841E-01703FA18B2D}" src="https://github.com/user-attachments/assets/d0818503-aba6-406b-912a-b226c2960c29" />
+
 ## Result:
 Thus the inverse of given matrix is successfully solved using python program
 
